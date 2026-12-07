@@ -1,0 +1,12 @@
+Feature_Condition,Contribution
+numeric__Aspartate_Aminotransferase > -0.09,0.09151159226423349
+numeric__Alamine_Aminotransferase > -0.12,0.0901332131479136
+numeric__Age <= -0.72,-0.04962395197411909
+numeric__Direct_Bilirubin <= -0.46,-0.04156383384319651
+-0.47 < numeric__Alkaline_Phosphotase <= -0.34,-0.03296924863319383
+numeric__Total_Proteins <= -0.73,-0.019594274992175018
+numeric__Total_Bilirubin <= -0.44,-0.01887741045643643
+categorical__Gender_Female > 0.00,-0.017421898125263374
+-0.70 < numeric__Albumin <= -0.07,0.014746051935768925
+numeric__Albumin_and_Globulin_Ratio > 0.47,-0.006785520166799414
+categorical__Gender_Male <= 1.00,0.0

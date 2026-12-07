@@ -1,0 +1,35 @@
+Feature_Condition,Contribution
+numeric__rbcc > 0.55,-0.08047663323132417
+numeric__hemo > 0.82,-0.07356819128128532
+numeric__sc <= -0.36,-0.06622243954131543
+-0.51 < numeric__sg <= 0.43,-0.06248291520961093
+numeric__pcv > 0.62,-0.05667464580501463
+categorical__htn_yes <= 0.00,-0.05048185242933746
+0.00 < categorical__htn_no <= 1.00,-0.0493940017550592
+categorical__dm_yes <= 0.00,-0.04875058041530021
+0.00 < categorical__dm_no <= 1.00,-0.03932398922445483
+numeric__su <= -0.35,-0.020366316385815392
+-0.23 < numeric__sod <= 0.08,0.015313586342541603
+numeric__bgr <= -0.56,-0.014639315463379297
+categorical__rbc_abnormal <= 0.00,-0.014180869008935375
+categorical__pe_yes <= 0.00,-0.012529749526598999
+categorical__pc_abnormal <= 0.00,-0.011696495667692482
+categorical__appet_poor <= 0.00,-0.010745751755481587
+numeric__bp <= -0.49,-0.008816454324165793
+-0.54 < numeric__wbcc <= -0.08,-0.00871076588745046
+numeric__al <= -0.68,-0.008676213521368197
+-0.54 < numeric__age <= 0.17,0.004634729304256082
+categorical__ba_present <= 0.00,-0.004340953311429158
+categorical__ane_yes <= 0.00,-0.004310119814824903
+-0.52 < numeric__pot <= -0.06,0.0037458183206356007
+categorical__cad_yes <= 0.00,-0.003541349399807244
+categorical__pcc_present <= 0.00,-0.00235011674647838
+-0.30 < numeric__bu <= 0.16,0.0005750829130643792
+categorical__ane_no <= 1.00,0.0
+categorical__ba_notpresent <= 1.00,0.0
+categorical__cad_no <= 1.00,0.0
+categorical__appet_good <= 1.00,0.0
+categorical__pe_no <= 1.00,0.0
+categorical__rbc_normal <= 1.00,0.0
+categorical__pc_normal <= 1.00,0.0
+categorical__pcc_notpresent <= 1.00,0.0
